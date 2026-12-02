@@ -335,7 +335,12 @@ export const ChromaGrid = ({
                 )}
                 {(item.badge || (interactive && (item.image || item.monogram))) && (
                   <div className="chroma-overlay">
-                    {item.badge && <span className="chroma-badge">{item.badge}</span>}
+                    {item.badge && (
+                      <span className="chroma-badge">
+                        {item.badge === "Live" && <span className="chroma-badge-live-indicator" />}
+                        {item.badge}
+                      </span>
+                    )}
                     {interactive && (
                       <span className="chroma-arrow" aria-hidden="true">
                         <ArrowUpRight className="size-3.5" />

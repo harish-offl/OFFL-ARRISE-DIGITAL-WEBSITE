@@ -181,9 +181,21 @@ export function SaasShowcase() {
                 </li>
               ))}
             </ul>
-            <ButtonLink href="/contact" className="mt-8" magnetic={false}>
-              Ask About This Product
-            </ButtonLink>
+            {selected.status === "Live" && selected.liveUrl ? (
+              <ButtonLink 
+                href={selected.liveUrl} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="mt-8" 
+                magnetic={false}
+              >
+                Visit Product
+              </ButtonLink>
+            ) : (
+              <ButtonLink href="/contact" className="mt-8" magnetic={false}>
+                Ask About This Product
+              </ButtonLink>
+            )}
           </div>
         </div>
       )}
