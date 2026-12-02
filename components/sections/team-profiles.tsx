@@ -87,7 +87,7 @@ export function TeamProfiles() {
                     )}
                     {member.whatsapp && (
                       <a
-                        href={`https://wa.me/${member.whatsapp}`}
+                        href={`https://wa.me/${member.whatsapp}?text=Hi%20${encodeURIComponent(member.name.split(' ').slice(-1)[0])}%2C%20I%20would%20like%20to%20discuss%20about%20ARRISE%20Digital`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex h-11 items-center gap-2 rounded-full border border-ink/20 px-5 font-body text-[0.6875rem] fw-semibold uppercase tracking-[0.08em] text-ink transition-colors duration-500 ease-out-expo hover:border-ink"
