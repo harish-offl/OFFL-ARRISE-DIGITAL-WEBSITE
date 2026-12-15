@@ -13,8 +13,6 @@ const pages = [
   ["/services/web-development", "service-web"],
   ["/work", "work"],
   ["/work/le-brew", "project-le-brew"],
-  ["/insights", "insights"],
-  ["/insights/social-media-that-earns-enquiries", "insight"],
   ["/contact", "contact"],
   ["/privacy-policy", "privacy"],
   ["/terms", "terms"],
@@ -73,7 +71,7 @@ async function scrollThrough(page) {
     }
     await scrollThrough(page);
     await page.screenshot({ path: `${OUT}/${name}-full.png`, fullPage: true });
-    if (["home", "about", "services", "work", "insights", "contact", "service-web", "project-le-brew", "insight"].includes(name)) {
+    if (["home", "about", "services", "work", "contact", "service-web", "project-le-brew"].includes(name)) {
       await page.screenshot({ path: `${OUT}/${name}-hero.png`, fullPage: false });
     }
   }
@@ -133,6 +131,10 @@ async function scrollThrough(page) {
     if (!href || href === "/api/contact") continue;
     const res = await context.request.get(BASE + href);
     if (res.status() >= 400) errors.push(`[link] ${href} -> ${res.status()}`);
+  }
+  for (const path of ["/saas", "/insights", "/insights/social-media-that-earns-enquiries"]) {
+    const res = await context.request.get(BASE + path);
+    if (res.status() !== 404) errors.push(`[removed-route] ${path} -> ${res.status()}`);
   }
   console.log("INTERNAL LINKS CHECKED", internalLinks.size);
 

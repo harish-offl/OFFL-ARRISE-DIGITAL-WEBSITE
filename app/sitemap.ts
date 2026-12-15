@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { insights } from "@/data/insights";
 import { clientProjects } from "@/data/portfolio";
 import { services } from "@/data/services";
 import { site } from "@/lib/site";
@@ -14,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/work`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/about`, lastModified: now, changeFrequency: "yearly", priority: 0.7 },
     { url: `${base}/team`, lastModified: now, changeFrequency: "yearly", priority: 0.7 },
-    { url: `${base}/insights`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: "yearly", priority: 0.8 },
     { url: `${base}/privacy-policy`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${base}/terms`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
@@ -34,12 +32,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const insightRoutes: MetadataRoute.Sitemap = insights.map((insight) => ({
-    url: `${base}/insights/${insight.slug}`,
-    lastModified: now,
-    changeFrequency: "yearly",
-    priority: 0.6,
-  }));
-
-  return [...staticRoutes, ...serviceRoutes, ...projectRoutes, ...insightRoutes];
+  return [...staticRoutes, ...serviceRoutes, ...projectRoutes];
 }

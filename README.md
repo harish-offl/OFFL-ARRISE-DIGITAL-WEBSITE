@@ -82,14 +82,13 @@ All content lives in typed data files — no CMS required:
 | --- | --- |
 | `data/services.ts` | Service copy, deliverables, benefits, process, FAQs, related work |
 | `data/projects.ts` | Case studies, categories, palettes, gallery captions |
-| `data/insights.ts` | Articles, categories, takeaways, category colour tones |
 | `data/faqs.ts` | Homepage and services FAQs |
 | `data/testimonials.ts` | Verified testimonials (intentionally empty) |
 | `data/company.ts` | Stats, process steps, differentiators, industries |
 | `data/navigation.ts` | Header/footer navigation |
 | `lib/site.ts` | Brand name, email, phone, social links, location, availability |
 
-Pages read from these files at build time. Project and insight detail routes use `generateStaticParams`.
+Pages read from these files at build time. Project detail routes use `generateStaticParams`.
 
 ---
 
@@ -115,8 +114,6 @@ app/
   services/[slug]/         Four service pages
   work/                    Filterable portfolio
   work/[slug]/             Case studies
-  insights/                Blog index
-  insights/[slug]/         Articles
   contact/                 Enquiry form
   privacy-policy/ terms/   Legal
   api/contact/             Server-side form delivery

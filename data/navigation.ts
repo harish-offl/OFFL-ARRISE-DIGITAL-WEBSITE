@@ -2,8 +2,6 @@ export const mainNav = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
   { label: "Work", href: "/work" },
-  { label: "Our SaaS", href: "/saas" },
-  { label: "Insights", href: "/insights" },
   { label: "About", href: "/about" },
   { label: "Team", href: "/team" },
   { label: "Contact", href: "/contact" },
@@ -16,8 +14,6 @@ export const footerNav = {
     { label: "Team", href: "/team" },
     { label: "Services", href: "/services" },
     { label: "Work", href: "/work" },
-    { label: "Our SaaS", href: "/saas" },
-    { label: "Insights", href: "/insights" },
     { label: "Contact", href: "/contact" },
   ],
   services: [
