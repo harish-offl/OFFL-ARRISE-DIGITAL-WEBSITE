@@ -267,11 +267,11 @@ export const getInsight = (slug: string) => insights.find((insight) => insight.s
 export type InsightTone = { base: string; tint: string; accent: string; ink: string };
 
 export const insightTones: Record<InsightCategory, InsightTone> = {
-  "Digital Marketing": { base: "#E8E4D9", tint: "#F5F1E8", accent: "#FF6B00", ink: "#111111" },
+  "Digital Marketing": { base: "#E8E4D9", tint: "#F5F1E8", accent: "#E63946", ink: "#111111" },
   "Social Media": { base: "#DDE3F5", tint: "#EEF2FB", accent: "#5B6BFF", ink: "#111111" },
-  Video: { base: "#1A1A1A", tint: "#2B2B2B", accent: "#FF6B35", ink: "#F7F7F5" },
-  "Web Development": { base: "#F4E5D6", tint: "#FCF2E6", accent: "#C25400", ink: "#2A1206" },
+  Video: { base: "#1A1A1A", tint: "#2B2B2B", accent: "#F06A72", ink: "#F7F7F5" },
+  "Web Development": { base: "#F4E5D6", tint: "#FCF2E6", accent: "#B3232B", ink: "#2A1206" },
   Branding: { base: "#F0E1D6", tint: "#F9EFE7", accent: "#B08954", ink: "#2A2118" },
   "AI Automation": { base: "#E7E1FA", tint: "#F2EEFE", accent: "#6B5BD6", ink: "#1D1830" },
-  "Business Growth": { base: "#F4E8C8", tint: "#FBF4E1", accent: "#C05A2C", ink: "#2A1E10" },
+  "Business Growth": { base: "#F4E8C8", tint: "#FBF4E1", accent: "#A02029", ink: "#2A1E10" },
 };

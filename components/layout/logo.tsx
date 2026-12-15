@@ -15,7 +15,7 @@ export function Logo({ dark = false, className }: { dark?: boolean; className?: 
         width={500}
         height={500}
         priority={!dark}
-        className="size-12 shrink-0 object-contain md:size-14"
+        className="size-12 shrink-0 object-contain [filter:hue-rotate(-25deg)_saturate(0.82)_brightness(0.9)] md:size-14"
       />
       <span
         className={cn(
@@ -23,7 +23,7 @@ export function Logo({ dark = false, className }: { dark?: boolean; className?: 
           dark ? "text-white" : "text-ink",
         )}
       >
-        Arrise <span className="text-[#F97316]">Digital</span>
+        Arrise <span className="text-[#E63946]">Digital</span>
       </span>
     </Link>
   );

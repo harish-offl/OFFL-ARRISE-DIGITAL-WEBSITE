@@ -84,7 +84,7 @@ export const services: Service[] = [
       },
     ],
     visual: "social",
-    accent: "#FF6B00",
+    accent: "#E63946",
     related: ["bangles-by-beauty", "bon-appetit", "dhiya-garments"],
   },
   {
@@ -156,7 +156,7 @@ export const services: Service[] = [
       note: "Aggregate views across video content produced for client channels.",
     },
     visual: "video",
-    accent: "#FF6B35",
+    accent: "#E63946",
     related: ["bon-appetit", "le-brew", "dhiya-garments"],
   },
   {

@@ -2,7 +2,8 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
+import { useReducedMotion } from "@/lib/use-reduced-motion";
 import { ArrowUpRight, Search } from "lucide-react";
 import { projectCategories, projects, type ProjectCategory } from "@/data/projects";
 import { cn } from "@/lib/utils";

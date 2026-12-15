@@ -236,7 +236,7 @@ export default async function ProjectPage({ params }: Props) {
                   href={project.website.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex h-14 shrink-0 items-center justify-center gap-3 rounded-full bg-lime px-8 font-body fw-semibold text-sm uppercase tracking-[0.06em] text-[#140A04] transition-colors duration-500 ease-out-expo hover:bg-[#E85D00]"
+                  className="group inline-flex h-14 shrink-0 items-center justify-center gap-3 rounded-full bg-lime px-8 font-body fw-semibold text-sm uppercase tracking-[0.06em] text-[#140A04] transition-colors duration-500 ease-out-expo hover:bg-[#B3232B]"
                 >
                   Visit live website
                   <ExternalLink className="size-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />

@@ -10,7 +10,7 @@ export function HeroScene(_props?: { x?: unknown; y?: unknown }) {
         />
         <div
           aria-hidden="true"
-          className="absolute -right-[20%] -top-[35%] size-[75%] rounded-full bg-[radial-gradient(circle,rgba(255,107,0,0.42),rgba(255,107,0,0.12)_45%,transparent_70%)] blur-2xl"
+          className="absolute -right-[20%] -top-[35%] size-[75%] rounded-full bg-[radial-gradient(circle,rgba(230,57,70,0.42),rgba(230,57,70,0.12)_45%,transparent_70%)] blur-2xl"
         />
 
         <div className="absolute left-[5%] top-[16%] z-20 w-[36%] overflow-hidden rounded-[0.65rem] border border-ink/10 bg-white shadow-[0_24px_50px_-22px_rgba(17,17,17,0.35)]">
@@ -51,7 +51,7 @@ export function HeroScene(_props?: { x?: unknown; y?: unknown }) {
 
         <div className="absolute left-[18%] top-[44%] z-10 h-[42%] w-[50%] overflow-hidden rounded-[0.55rem] border-[0.28rem] border-[#1A1A1A] bg-[#101010] shadow-[0_26px_55px_-25px_rgba(17,17,17,0.65)]">
           <div className="relative h-full w-full overflow-hidden bg-[#0B0B0B]">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_28%,#2C37D8_0%,transparent_42%),radial-gradient(circle_at_78%_58%,#FF6B00_0%,transparent_42%),radial-gradient(circle_at_45%_90%,#FFB15C_0%,transparent_48%)] opacity-90" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_28%,#2C37D8_0%,transparent_42%),radial-gradient(circle_at_78%_58%,#E63946_0%,transparent_42%),radial-gradient(circle_at_45%_90%,#F06A72_0%,transparent_48%)] opacity-90" />
             <div className="absolute inset-x-0 bottom-0 flex h-[18%] items-end gap-[2px] bg-gradient-to-t from-black/50 to-transparent px-2 pb-1.5">
               {[22, 34, 18, 42, 30, 48, 20, 36, 26, 44, 18, 38, 28, 46, 24, 32, 40, 22, 36, 30].map(
                 (height, index) => (
@@ -74,7 +74,7 @@ export function HeroScene(_props?: { x?: unknown; y?: unknown }) {
             <span className="size-1 rounded-full bg-[#FF6058]" />
             <span className="ml-auto h-0.5 w-5 rounded-full bg-ink/20" />
           </div>
-          <div className="m-1 h-[7.2rem] rounded-[0.45rem] bg-[radial-gradient(circle_at_35%_25%,#FFD9B8_0%,#C98255_38%,#6E3B24_78%,#3A1F14_100%)] sm:h-[9rem] md:h-[11rem]">
+          <div className="m-1 h-[7.2rem] rounded-[0.45rem] bg-[radial-gradient(circle_at_35%_25%,#FFD9DC_0%,#E66A70_38%,#8E1B22_78%,#3A0C11_100%)] sm:h-[9rem] md:h-[11rem]">
             <div className="flex h-full flex-col justify-end p-2">
               <span className="font-display text-[0.35rem] uppercase tracking-[0.24em] text-white/80">
                 New drop

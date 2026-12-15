@@ -18,7 +18,7 @@ type MediaGalleryProps = {
 export function AssetPending({
   label,
   hint,
-  accent = "#FF6B00",
+  accent = "#E63946",
   icon,
 }: {
   label: string;
@@ -53,7 +53,7 @@ export function AssetPending({
 
 export function MediaGallery({
   images,
-  accent = "#FF6B00",
+  accent = "#E63946",
   pendingLabels = ["Asset 01", "Asset 02"],
   dense = false,
 }: MediaGalleryProps) {

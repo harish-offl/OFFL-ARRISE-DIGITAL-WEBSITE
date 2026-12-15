@@ -135,7 +135,7 @@ lib/                       Site config, validation, utilities
 
 ## Design system
 
-- **Palette:** paper `#F7F7F5`, ink `#111111`, muted `#777777`, line `#E5E5E5`, accent `#FF6B00`.
+- **Palette:** paper `#F7F7F5`, ink `#111111`, muted `#777777`, line `#E5E5E5`, accent `#E63946`.
 - **Type:** Space Grotesk (display), Inter (body), Instrument Serif (editorial italic accents).
 - **Motion:** reveals on scroll, hover-preview services, magnetic buttons, marquee, custom cursor, scroll progress. All animation respects `prefers-reduced-motion`.
 - **Visuals:** project and insight covers are generated with CSS/SVG (no stock imagery or broken external assets). Replace with real project imagery in `components/ui/project-cover.tsx` / `insight-cover.tsx` when assets are available.

@@ -287,7 +287,7 @@ export const ChromaGrid = ({
     >
       <div className="chroma-grid-inner">
         {data.map((item, index) => {
-          const accent = item.accent ?? "#FF6B00";
+          const accent = item.accent ?? "#E63946";
           const key = item.id ?? `${item.title ?? "item"}-${index}`;
           const interactive =
             item.interactive ?? Boolean(item.href ?? item.onSelect);

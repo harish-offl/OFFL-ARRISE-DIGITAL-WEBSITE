@@ -29,22 +29,22 @@ export default async function Image() {
             width: "520px",
             height: "520px",
             borderRadius: "9999px",
-            background: "#FF6B00",
+            background: "#E63946",
             opacity: 0.14,
           }}
         />
         <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 26 }}>
           <svg width="40" height="46" viewBox="0 0 116 132">
             <path
-              fill="#FF6B00"
+              fill="#E63946"
               d="M75 10 L26 58 C19 67 17 78 22 88 C27 97 40 98 50 88 C38 84 38 71 48 66 L75 44 L100 64 L105 34 Z"
             />
             <path
               fill="rgba(247,247,245,0.7)"
               d="M34 128 C72 124 100 100 102 68 C80 88 54 108 34 128 Z"
             />
-            <rect x="94" y="1" width="14" height="15" rx="3" fill="#FF8A00" />
-            <rect x="107" y="18" width="9" height="9" rx="2" fill="#FF9E00" />
+            <rect x="94" y="1" width="14" height="15" rx="3" fill="#F15A63" />
+            <rect x="107" y="18" width="9" height="9" rx="2" fill="#F7898F" />
           </svg>
           <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
             <span style={{ fontWeight: 700, letterSpacing: "-0.02em" }}>ARRISE</span>
@@ -58,7 +58,7 @@ export default async function Image() {
               fontSize: 18,
               letterSpacing: "0.24em",
               textTransform: "uppercase",
-              color: "#FF6B00",
+              color: "#E63946",
               marginBottom: 24,
             }}
           >

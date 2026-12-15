@@ -53,7 +53,7 @@ export function Cursor() {
           animate={{
             width: label ? 86 : 12,
             height: label ? 86 : 12,
-            backgroundColor: label ? "#FF6B00" : "#FAF6F2",
+            backgroundColor: label ? "#E63946" : "#FAF6F2",
             color: "#140A04",
           }}
           transition={{ type: "spring", stiffness: 320, damping: 26 }}

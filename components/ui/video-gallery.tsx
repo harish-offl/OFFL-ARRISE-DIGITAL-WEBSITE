@@ -33,7 +33,7 @@ const formatTime = (seconds: number) => {
 
 export function VideoGallery({
   videos,
-  accent = "#FF6B00",
+  accent = "#E63946",
   pendingLabels = ["Video 01", "Video 02"],
 }: VideoGalleryProps) {
   const [activeIndex, setActiveIndex] = useState(0);

@@ -4,6 +4,15 @@ import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
+import { ChristmasThemeProvider } from "@/components/christmas/christmas-theme-provider";
+import { ChristmasSparkleProvider } from "@/components/christmas/christmas-sparkle-effect";
+import { MotionProvider } from "@/components/christmas/motion-provider";
+import { ChristmasAmbientBackground } from "@/components/christmas/christmas-ambient-background";
+import { GlobalSnowfall } from "@/components/christmas/global-snowfall";
+import { InteractiveStarField } from "@/components/christmas/interactive-star-field";
+import { ChristmasCursorTrail } from "@/components/christmas/christmas-cursor-trail";
+import { ChristmasDivider } from "@/components/christmas/christmas-decorations";
+import { PageTransition } from "@/components/christmas/page-transition";
 import { site, socials } from "@/lib/site";
 
 const bricolageGrotesque = localFont({
@@ -106,22 +115,38 @@ const structuredData = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${bricolageGrotesque.variable} ${bricolageGrotesque.className}`}>
+    <html
+      lang="en"
+      className={`christmas-theme ${bricolageGrotesque.variable} ${bricolageGrotesque.className}`}
+    >
       <body className={`${bricolageGrotesque.className} bg-paper text-ink antialiased`}>
-        <a
-          href="#main"
-          className="sr-only z-[500] rounded-full bg-lime px-5 py-3 text-sm text-[#140A04] focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
-        >
-          Skip to content
-        </a>
-        <ScrollProgress />
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-        />
+        <ChristmasThemeProvider>
+          <MotionProvider>
+            <ChristmasSparkleProvider>
+              <ChristmasAmbientBackground />
+              <GlobalSnowfall />
+              <InteractiveStarField />
+              <ChristmasCursorTrail />
+              <a
+                href="#main"
+                className="sr-only z-[500] rounded-full bg-lime px-5 py-3 text-sm text-[#140A04] focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+              >
+                Skip to content
+              </a>
+              <ScrollProgress />
+              <Header />
+              <main id="main">
+                <PageTransition>{children}</PageTransition>
+              </main>
+              <ChristmasDivider />
+              <Footer />
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+              />
+            </ChristmasSparkleProvider>
+          </MotionProvider>
+        </ChristmasThemeProvider>
       </body>
     </html>
   );

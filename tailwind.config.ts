@@ -18,10 +18,10 @@ const config: Config = {
         muted: "#777777",
         line: "#E5E5E5",
         "line-dark": "#2A2A2A",
-        lime: "#FF6B00",
-        "lime-soft": "#FFF0E5",
-        "lime-dark": "#E85D00",
-        accent: "#FFB15C",
+        lime: "#E63946",
+        "lime-soft": "#FBE9EA",
+        "lime-dark": "#B3232B",
+        accent: "#F06A72",
       },
       fontFamily: {
         sans: ["var(--font-bricolage-grotesque)", "system-ui", "sans-serif"],
@@ -47,8 +47,8 @@ const config: Config = {
         "in-out-expo": "cubic-bezier(0.87, 0, 0.13, 1)",
       },
       boxShadow: {
-        glow: "0 0 0 1px rgba(255,107,0,0.2), 0 24px 70px -24px rgba(255,107,0,0.35)",
-        "glow-lg": "0 0 90px -10px rgba(255,107,0,0.35)",
+        glow: "0 0 0 1px rgba(230,57,70,0.2), 0 24px 70px -24px rgba(230,57,70,0.35)",
+        "glow-lg": "0 0 90px -10px rgba(230,57,70,0.35)",
         float: "0 30px 70px -30px rgba(17,17,17,0.25)",
       },
       keyframes: {

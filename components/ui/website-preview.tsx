@@ -7,7 +7,7 @@ export function WebsitePreview({
   url,
   title,
   monogram,
-  accent = "#FF6B00",
+  accent = "#E63946",
 }: {
   url: string;
   title: string;
@@ -85,7 +85,7 @@ export function WebsitePreview({
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-lime px-5 py-2.5 font-mono text-[0.625rem] uppercase tracking-[0.14em] text-[#140A04] transition-colors hover:bg-[#E85D00]"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-lime px-5 py-2.5 font-mono text-[0.625rem] uppercase tracking-[0.14em] text-[#140A04] transition-colors hover:bg-[#B3232B]"
               >
                 Visit live website
                 <ExternalLink className="size-3.5" />

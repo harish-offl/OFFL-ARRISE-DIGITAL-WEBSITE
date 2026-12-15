@@ -48,6 +48,9 @@ export function Header() {
     return href === "/" ? pathname === "/" : pathname.startsWith(href);
   };
 
+  const isDarkHero =
+    !scrolled && (pathname.startsWith("/services/") || pathname.startsWith("/work/"));
+
   return (
     <>
       <header
@@ -60,16 +63,19 @@ export function Header() {
       >
         <div className="shell grid h-[84px] grid-cols-[1fr_auto_1fr] items-start gap-6 lg:h-[92px] pt-[env(safe-area-inset-top)] lg:pt-6">
           <div className="justify-self-start">
-            <Logo />
+            <Logo dark={isDarkHero} />
           </div>
 
           <div className="hidden lg:flex items-center justify-self-center gap-8">
             <PillNav
               items={mainNav.map((item) => ({ label: item.label, href: item.href }))}
+              linkComponent={Link}
               activeHref={pathname}
               itemStyle="plain"
               hoverEffect="glide"
               indicator="pill"
+              highlightColor="#E6C15A"
+              highlightTextColor="#0B2E21"
               layout="joined"
               bounce={0.84}
               collapse="never"
@@ -92,7 +98,10 @@ export function Header() {
               aria-label="Open menu"
               aria-expanded={open}
               aria-controls="mobile-menu"
-              className="grid size-11 place-items-center rounded-full border border-ink/15 text-ink transition-colors hover:border-lime hover:text-lime lg:hidden"
+              className={cn(
+                "grid size-11 place-items-center rounded-full border transition-colors hover:border-lime hover:text-lime lg:hidden",
+                isDarkHero ? "border-white/25 text-white" : "border-ink/15 text-ink",
+              )}
             >
               <Menu className="size-5" />
             </button>
@@ -115,7 +124,7 @@ export function Header() {
           >
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-[radial-gradient(90%_90%_at_50%_120%,rgba(255,107,0,0.16),transparent_70%)]"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-[radial-gradient(90%_90%_at_50%_120%,rgba(230,57,70,0.16),transparent_70%)]"
             />
             <div className="shell relative flex h-[84px] shrink-0 items-center justify-between">
               <Logo />

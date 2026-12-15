@@ -1,7 +1,8 @@
 "use client";
 
 import { useMemo, useState, useCallback } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
+import { useReducedMotion } from "@/lib/use-reduced-motion";
 import {
   portfolioProjects,
   portfolioCategories,
@@ -140,7 +141,7 @@ export function PortfolioShowcase() {
                     <button
                       type="button"
                       onClick={() => handleFilter("All Projects")}
-                      className="mt-6 rounded-full font-mono bg-lime px-6 py-2.5 text-[0.6875rem] uppercase tracking-[0.12em] text-[#140A04] transition-colors hover:bg-[#E85D00]"
+                      className="mt-6 rounded-full font-mono bg-lime px-6 py-2.5 text-[0.6875rem] uppercase tracking-[0.12em] text-[#140A04] transition-colors hover:bg-[#B3232B]"
                     >
                       Reset filters
                     </button>

@@ -1,13 +1,14 @@
 "use client";
 
 import { useRef, useState, type ReactNode, type MouseEvent } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useReducedMotion } from "@/lib/use-reduced-motion";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const variants = {
-  lime: "bg-lime text-[#0D0D0D] hover:bg-[#E85D00] border border-transparent shadow-[0_0_0_1px_rgba(255,107,0,0.25)]",
+  lime: "bg-lime text-[#0D0D0D] hover:bg-[#B3232B] border border-transparent shadow-[0_0_0_1px_rgba(230,57,70,0.25)]",
   solid: "bg-night text-white hover:bg-lime hover:text-[#0D0D0D] border border-night",
   outline: "border border-ink/20 text-ink hover:bg-night hover:text-white",
   ghost: "border border-transparent text-ink hover:bg-ink/5",

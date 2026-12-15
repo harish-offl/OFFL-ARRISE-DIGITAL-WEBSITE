@@ -29,7 +29,7 @@ export function ServiceVisual({
 
 function Social() {
   return (
-    <div className="relative h-full w-full bg-[#140A05]">
+    <div className="relative h-full w-full bg-[#140709]">
       <div className="noise-grid absolute inset-0 opacity-60" />
       <div className="absolute -left-10 -top-10 size-40 rounded-full bg-lime/50 blur-2xl" />
 
@@ -46,7 +46,7 @@ function Social() {
           </div>
           <div className="mt-2.5 grid flex-1 grid-cols-3 grid-rows-3 gap-1">
             {[
-              "bg-[#FF6B00]","bg-[#4A1F08]","bg-[#3A1A08]","bg-[#FF8A2B]","bg-[#4A1F08]","bg-[#FF6B00]","bg-[#1A0D06]","bg-[#FFB15C]","bg-[#B24A00]",
+              "bg-[#E63946]","bg-[#4A0F14]","bg-[#3A0C11]","bg-[#F15A63]","bg-[#4A0F14]","bg-[#E63946]","bg-[#1A0709]","bg-[#F06A72]","bg-[#A02029]",
             ].map((tone, index) => (
               <div key={index} className={cn("rounded-[3px]", tone)} />
             ))}
@@ -97,10 +97,10 @@ function Social() {
 function Video() {
   return (
     <div className="relative h-full w-full bg-[#191919] p-4 md:p-5">
-      <div className="absolute inset-0 opacity-20 [background-image:radial-gradient(circle_at_20%_20%,#FF6B00_0,transparent_45%),radial-gradient(circle_at_80%_60%,#C25400_0,transparent_45%)]" />
+      <div className="absolute inset-0 opacity-20 [background-image:radial-gradient(circle_at_20%_20%,#E63946_0,transparent_45%),radial-gradient(circle_at_80%_60%,#C92A37_0,transparent_45%)]" />
       <div className="relative flex gap-2">
-        <div className="relative aspect-video flex-1 overflow-hidden rounded-md bg-gradient-to-br from-[#1A0A04] via-[#B24A00] to-[#FF6B00]">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_60%_40%,rgba(255,210,150,0.4),transparent_60%)]" />
+        <div className="relative aspect-video flex-1 overflow-hidden rounded-md bg-gradient-to-br from-[#1A0709] via-[#A02029] to-[#E63946]">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_60%_40%,rgba(255,225,228,0.38),transparent_60%)]" />
           <div className="absolute left-2 top-2 flex items-center gap-1.5">
             <span className="size-1.5 rounded-full bg-[#FF5C5C]" />
             <span className="text-[0.4375rem] uppercase tracking-[0.18em] text-white/60">Rec</span>
@@ -123,9 +123,9 @@ function Video() {
         </div>
         <div className="flex w-[30%] flex-col gap-1.5">
           {[
-            "from-[#FF6B00] to-[#8A3500]",
-            "from-[#FF8A2B] to-[#B24A00]",
-            "from-[#FFB15C] to-[#4A1F08]",
+            "from-[#E63946] to-[#7A1720]",
+            "from-[#F15A63] to-[#A02029]",
+            "from-[#F06A72] to-[#4A0F14]",
           ].map((tone, index) => (
             <div
               key={index}
@@ -178,10 +178,10 @@ function Video() {
 
 function Web() {
   return (
-    <div className="relative h-full w-full bg-[#140A05] p-4 md:p-5">
+    <div className="relative h-full w-full bg-[#140709] p-4 md:p-5">
       <div className="absolute -right-8 -top-8 size-40 rounded-full bg-lime/20 blur-2xl" />
-      <div className="relative h-full overflow-hidden rounded-lg border border-white/10 bg-[#140A05] shadow-[0_30px_60px_-25px_rgba(0,0,0,0.8)]">
-        <div className="flex items-center gap-1.5 border-b border-white/10 bg-[#1A0D06] px-3 py-2">
+      <div className="relative h-full overflow-hidden rounded-lg border border-white/10 bg-[#140709] shadow-[0_30px_60px_-25px_rgba(0,0,0,0.8)]">
+        <div className="flex items-center gap-1.5 border-b border-white/10 bg-[#1A0709] px-3 py-2">
           <span className="size-1.5 rounded-full bg-[#FF6058]" />
           <span className="size-1.5 rounded-full bg-[#FFBD2E]" />
           <span className="size-1.5 rounded-full bg-[#28C840]" />
@@ -216,7 +216,7 @@ function Web() {
             </div>
           </div>
           <div className="relative flex-1 bg-[#111111]">
-            <div className="absolute inset-3 rounded-sm bg-[radial-gradient(circle_at_40%_30%,#FF6B00,transparent_60%),radial-gradient(circle_at_70%_75%,#FFB15C,transparent_55%)]" />
+            <div className="absolute inset-3 rounded-sm bg-[radial-gradient(circle_at_40%_30%,#E63946,transparent_60%),radial-gradient(circle_at_70%_75%,#F06A72,transparent_55%)]" />
             <div className="absolute inset-x-3 bottom-3 flex items-end justify-between">
               <div className="font-display text-[0.5rem] uppercase tracking-widest text-white/50">
                 01 / 04
@@ -231,7 +231,7 @@ function Web() {
         <div className="rounded-[0.6rem] bg-night-2 p-1.5">
           <div className="mx-auto h-0.5 w-3 rounded-full bg-white/30" />
           <div className="mt-1.5 space-y-1">
-            <div className="h-3 rounded-sm bg-[radial-gradient(circle_at_60%_30%,#FF6B00,#140A05)]" />
+            <div className="h-3 rounded-sm bg-[radial-gradient(circle_at_60%_30%,#E63946,#140709)]" />
             <div className="h-1 w-6 rounded-full bg-white/50" />
             <div className="h-1 w-4 rounded-full bg-white/20" />
             <div className="h-2 w-7 rounded-full bg-lime" />
@@ -244,7 +244,7 @@ function Web() {
 
 function Ai() {
   return (
-    <div className="relative h-full w-full bg-[#140A05] p-4 md:p-5">
+    <div className="relative h-full w-full bg-[#140709] p-4 md:p-5">
       <div className="noise-grid absolute inset-0 opacity-40" />
       <div className="absolute -left-6 bottom-0 size-36 rounded-full bg-lime/25 blur-2xl" />
 
@@ -257,7 +257,7 @@ function Ai() {
         <path
           d="M80 80 C 150 80, 160 150, 220 150 S 300 120, 330 120"
           fill="none"
-          stroke="#FF6B00"
+          stroke="#E63946"
           strokeWidth="1.5"
           strokeDasharray="4 5"
           opacity="0.45"
@@ -265,7 +265,7 @@ function Ai() {
         <path
           d="M220 150 C 260 150, 270 220, 320 220"
           fill="none"
-          stroke="#FF6B00"
+          stroke="#E63946"
           strokeWidth="1.5"
           strokeDasharray="4 5"
           opacity="0.45"
@@ -285,13 +285,13 @@ function Ai() {
               </div>
             </div>
           </div>
-          <div className="rounded-md border border-white/10 bg-white/[0.06] px-2 py-1.5 text-[0.4375rem] font-semibold uppercase tracking-widest text-[#FF6B00] backdrop-blur">
+          <div className="rounded-md border border-white/10 bg-white/[0.06] px-2 py-1.5 text-[0.4375rem] font-semibold uppercase tracking-widest text-[#E63946] backdrop-blur">
             Workflow
           </div>
         </div>
 
         <div className="mx-auto w-[78%] space-y-1.5">
-          <div className="ml-auto w-fit max-w-[85%] rounded-xl rounded-br-sm bg-[#4A1F08] px-3 py-2 text-[0.5rem] leading-relaxed text-ink/80">
+          <div className="ml-auto w-fit max-w-[85%] rounded-xl rounded-br-sm bg-[#4A0F14] px-3 py-2 text-[0.5rem] leading-relaxed text-ink/80">
             New enquiry received
           </div>
           <div className="w-fit max-w-[88%] rounded-xl rounded-bl-sm border border-white/10 bg-night-2 px-3 py-2 shadow-sm">
@@ -302,19 +302,19 @@ function Ai() {
             <div className="mt-1 h-1 w-20 rounded-full bg-ink/15" />
             <div className="mt-0.5 h-1 w-14 rounded-full bg-ink/10" />
           </div>
-          <div className="ml-auto w-fit max-w-[85%] rounded-xl rounded-br-sm bg-[#FF6B00] px-3 py-2 text-[0.5rem] leading-relaxed text-white">
+          <div className="ml-auto w-fit max-w-[85%] rounded-xl rounded-br-sm bg-[#E63946] px-3 py-2 text-[0.5rem] leading-relaxed text-white">
             Assigned to team · CRM updated
           </div>
         </div>
 
         <div className="flex items-center justify-between rounded-lg border border-white/10 bg-night-2/90 px-3 py-2 backdrop-blur">
           <div className="flex items-center gap-2">
-            <span className="size-1.5 animate-pulse-soft rounded-full bg-[#FF6B00]" />
+            <span className="size-1.5 animate-pulse-soft rounded-full bg-[#E63946]" />
             <span className="text-[0.4375rem] font-semibold uppercase tracking-[0.16em] text-ink/60">
               Follow-up automation
             </span>
           </div>
-          <div className="flex h-3 w-6 items-center rounded-full bg-[#FF6B00] px-0.5">
+          <div className="flex h-3 w-6 items-center rounded-full bg-[#E63946] px-0.5">
             <span className="ml-auto size-2 rounded-full bg-white" />
           </div>
         </div>
